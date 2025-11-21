@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0534365036b44cd9888547d719f01b9f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_0534365036b44cd9888547d719f01b9f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0534365036b44cd9888547d719f01b9f = L.map(
+                "map_0534365036b44cd9888547d719f01b9f",
+                {
+                    center: [-17.3935, -66.157],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0419b74347a64dd458f1b06ff9600faf = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0419b74347a64dd458f1b06ff9600faf.addTo(map_0534365036b44cd9888547d719f01b9f);
+        
+    
+            var marker_e3733c350c9293d2f3c2b890dd2631cc = L.marker(
+                [-17.3935, -66.157],
+                {
+}
+            ).addTo(map_0534365036b44cd9888547d719f01b9f);
+        
+    
+            var icon_8445b480308afe32c857b0ce70f30d6a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83c66e4a306d96e9965cde3fa46c94cb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8ba9bca22353c5dea748b8c9880a81e4 = $(`<div id="html_8ba9bca22353c5dea748b8c9880a81e4" style="width: 100.0%; height: 100.0%;">         <table border=1 class='table table-success table-striped'>         <tr><td colspan='2'><img src='/static/fotos/tienda_barrio.jpg' width='250' height='200'></td></tr>         <tr><td>Tienda:</td><td>Doña Filomena</td></tr>         <tr><td>Contacto:</td><td>Filomena Delgado</td></tr>         <tr><td>Direccion:</td><td>Calle La Tablada #4533</td></tr>         <tr><td>Teléfono:</td><td>77788899</td></tr>         <tr><td colspan='2'><center><a class='btn btn-primary' href='/pedido'         style='color: white;'>Ver Pedido</a></center></td></tr>         </table>         </div>`)[0];
+                popup_83c66e4a306d96e9965cde3fa46c94cb.setContent(html_8ba9bca22353c5dea748b8c9880a81e4);
+            
+        
+
+        marker_e3733c350c9293d2f3c2b890dd2631cc.bindPopup(popup_83c66e4a306d96e9965cde3fa46c94cb)
+        ;
+
+        
+    
+    
+            marker_e3733c350c9293d2f3c2b890dd2631cc.bindTooltip(
+                `<div>
+                     Tienda: Doña Filomena
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e3733c350c9293d2f3c2b890dd2631cc.setIcon(icon_8445b480308afe32c857b0ce70f30d6a);
+            
+    
+            var marker_f0b854dc168457020493dee78b42ea88 = L.marker(
+                [-17.385, -66.17],
+                {
+}
+            ).addTo(map_0534365036b44cd9888547d719f01b9f);
+        
+    
+            var icon_b39caecd73490a473b24af187817b1d0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8a38e3a09cba1c7bdf1c64b487aaeedb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_352c0808152177de7ec1ad31f1607b13 = $(`<div id="html_352c0808152177de7ec1ad31f1607b13" style="width: 100.0%; height: 100.0%;">         <table border=1 class='table table-success table-striped'>         <tr><td colspan='2'><img src='/static/fotos/tienda_barrio.jpg' width='250' height='200'></td></tr>         <tr><td>Tienda:</td><td>Abarrotes El Carmen</td></tr>         <tr><td>Contacto:</td><td>Carmen Rojas</td></tr>         <tr><td>Direccion:</td><td>Av. Blanco Galindo Km 2</td></tr>         <tr><td>Teléfono:</td><td>76543210</td></tr>         <tr><td colspan='2'><center><a class='btn btn-primary' href='/pedido'         style='color: white;'>Ver Pedido</a></center></td></tr>         </table>         </div>`)[0];
+                popup_8a38e3a09cba1c7bdf1c64b487aaeedb.setContent(html_352c0808152177de7ec1ad31f1607b13);
+            
+        
+
+        marker_f0b854dc168457020493dee78b42ea88.bindPopup(popup_8a38e3a09cba1c7bdf1c64b487aaeedb)
+        ;
+
+        
+    
+    
+            marker_f0b854dc168457020493dee78b42ea88.bindTooltip(
+                `<div>
+                     Tienda: Abarrotes El Carmen
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f0b854dc168457020493dee78b42ea88.setIcon(icon_b39caecd73490a473b24af187817b1d0);
+            
+    
+            var marker_d4474a82d506442affa29a6c3c30d6c3 = L.marker(
+                [-17.398, -66.142],
+                {
+}
+            ).addTo(map_0534365036b44cd9888547d719f01b9f);
+        
+    
+            var icon_d21541a1677cc5eea5076b1bfa3a67cd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8c545d76ed738937827747aff233e1bf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_63422cf21dda6267545a106feb4f5adf = $(`<div id="html_63422cf21dda6267545a106feb4f5adf" style="width: 100.0%; height: 100.0%;">         <table border=1 class='table table-success table-striped'>         <tr><td colspan='2'><img src='/static/fotos/tienda_barrio.jpg' width='250' height='200'></td></tr>         <tr><td>Tienda:</td><td>Minimarket Los Andes</td></tr>         <tr><td>Contacto:</td><td>Juan Mamani</td></tr>         <tr><td>Direccion:</td><td>Av. América Este #345</td></tr>         <tr><td>Teléfono:</td><td>70707070</td></tr>         <tr><td colspan='2'><center><a class='btn btn-primary' href='/pedido'         style='color: white;'>Ver Pedido</a></center></td></tr>         </table>         </div>`)[0];
+                popup_8c545d76ed738937827747aff233e1bf.setContent(html_63422cf21dda6267545a106feb4f5adf);
+            
+        
+
+        marker_d4474a82d506442affa29a6c3c30d6c3.bindPopup(popup_8c545d76ed738937827747aff233e1bf)
+        ;
+
+        
+    
+    
+            marker_d4474a82d506442affa29a6c3c30d6c3.bindTooltip(
+                `<div>
+                     Tienda: Minimarket Los Andes
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d4474a82d506442affa29a6c3c30d6c3.setIcon(icon_d21541a1677cc5eea5076b1bfa3a67cd);
+            
+    
+            var marker_3df37bc018fef51d1d7074a486261cb3 = L.marker(
+                [-17.405, -66.161],
+                {
+}
+            ).addTo(map_0534365036b44cd9888547d719f01b9f);
+        
+    
+            var icon_5bea504f5039f0844246c5cdce979bdf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_115f5818ccf4f1ca8b4136bd0089b156 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8fa657f60f01db16fb36e0f61b796975 = $(`<div id="html_8fa657f60f01db16fb36e0f61b796975" style="width: 100.0%; height: 100.0%;">         <table border=1 class='table table-success table-striped'>         <tr><td colspan='2'><img src='/static/fotos/tienda_barrio.jpg' width='250' height='200'></td></tr>         <tr><td>Tienda:</td><td>Tienda Don Pedro</td></tr>         <tr><td>Contacto:</td><td>Pedro Flores</td></tr>         <tr><td>Direccion:</td><td>Calle Jordán #1234</td></tr>         <tr><td>Teléfono:</td><td>71234567</td></tr>         <tr><td colspan='2'><center><a class='btn btn-primary' href='/pedido'         style='color: white;'>Ver Pedido</a></center></td></tr>         </table>         </div>`)[0];
+                popup_115f5818ccf4f1ca8b4136bd0089b156.setContent(html_8fa657f60f01db16fb36e0f61b796975);
+            
+        
+
+        marker_3df37bc018fef51d1d7074a486261cb3.bindPopup(popup_115f5818ccf4f1ca8b4136bd0089b156)
+        ;
+
+        
+    
+    
+            marker_3df37bc018fef51d1d7074a486261cb3.bindTooltip(
+                `<div>
+                     Tienda: Tienda Don Pedro
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3df37bc018fef51d1d7074a486261cb3.setIcon(icon_5bea504f5039f0844246c5cdce979bdf);
+            
+    
+            var marker_a7d8fa2f453e1adeabdbf954d9f00ea7 = L.marker(
+                [-17.3925, -66.148],
+                {
+}
+            ).addTo(map_0534365036b44cd9888547d719f01b9f);
+        
+    
+            var icon_f32deb17f32da82911742a70fa183679 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0a4f9f0e74a2af677baebaa206b4b912 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f45ffee216f2b685b19e912cf8087ed8 = $(`<div id="html_f45ffee216f2b685b19e912cf8087ed8" style="width: 100.0%; height: 100.0%;">         <table border=1 class='table table-success table-striped'>         <tr><td colspan='2'><img src='/static/fotos/tienda_barrio.jpg' width='250' height='200'></td></tr>         <tr><td>Tienda:</td><td>Mercadito Central</td></tr>         <tr><td>Contacto:</td><td>María Gutiérrez</td></tr>         <tr><td>Direccion:</td><td>Av. Ayacucho #887</td></tr>         <tr><td>Teléfono:</td><td>78901234</td></tr>         <tr><td colspan='2'><center><a class='btn btn-primary' href='/pedido'         style='color: white;'>Ver Pedido</a></center></td></tr>         </table>         </div>`)[0];
+                popup_0a4f9f0e74a2af677baebaa206b4b912.setContent(html_f45ffee216f2b685b19e912cf8087ed8);
+            
+        
+
+        marker_a7d8fa2f453e1adeabdbf954d9f00ea7.bindPopup(popup_0a4f9f0e74a2af677baebaa206b4b912)
+        ;
+
+        
+    
+    
+            marker_a7d8fa2f453e1adeabdbf954d9f00ea7.bindTooltip(
+                `<div>
+                     Tienda: Mercadito Central
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a7d8fa2f453e1adeabdbf954d9f00ea7.setIcon(icon_f32deb17f32da82911742a70fa183679);
+            
+    
+            var marker_befa08d23f00b008627fd9260c94b3cb = L.marker(
+                [-17.388, -66.155],
+                {
+}
+            ).addTo(map_0534365036b44cd9888547d719f01b9f);
+        
+    
+            var icon_34b42d6acff706ae375e5e85715bd569 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_462561b948fefebcfe08d18850a7b4c8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eb5362444717ef8a74a8a9cf418f789d = $(`<div id="html_eb5362444717ef8a74a8a9cf418f789d" style="width: 100.0%; height: 100.0%;">         <table border=1 class='table table-success table-striped'>         <tr><td colspan='2'><img src='/static/fotos/tienda_barrio.jpg' width='250' height='200'></td></tr>         <tr><td>Tienda:</td><td>Almacén El Sol</td></tr>         <tr><td>Contacto:</td><td>Roberto Mendoza</td></tr>         <tr><td>Direccion:</td><td>Av. Heroinas #765</td></tr>         <tr><td>Teléfono:</td><td>76767676</td></tr>         <tr><td colspan='2'><center><a class='btn btn-primary' href='/pedido'         style='color: white;'>Ver Pedido</a></center></td></tr>         </table>         </div>`)[0];
+                popup_462561b948fefebcfe08d18850a7b4c8.setContent(html_eb5362444717ef8a74a8a9cf418f789d);
+            
+        
+
+        marker_befa08d23f00b008627fd9260c94b3cb.bindPopup(popup_462561b948fefebcfe08d18850a7b4c8)
+        ;
+
+        
+    
+    
+            marker_befa08d23f00b008627fd9260c94b3cb.bindTooltip(
+                `<div>
+                     Tienda: Almacén El Sol
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_befa08d23f00b008627fd9260c94b3cb.setIcon(icon_34b42d6acff706ae375e5e85715bd569);
+            
+    
+            var marker_0556c28e34b72a7823b46bf1d6f2e1b1 = L.marker(
+                [-17.401, -66.152],
+                {
+}
+            ).addTo(map_0534365036b44cd9888547d719f01b9f);
+        
+    
+            var icon_54d42e361a6a08bfe182a39030849385 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2723e2453516f0cd1a62a8d974f20c70 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d06e0af7819daf07363fc1419cfa4f88 = $(`<div id="html_d06e0af7819daf07363fc1419cfa4f88" style="width: 100.0%; height: 100.0%;">         <table border=1 class='table table-success table-striped'>         <tr><td colspan='2'><img src='/static/fotos/tienda_barrio.jpg' width='250' height='200'></td></tr>         <tr><td>Tienda:</td><td>Tienda Doña Rosa</td></tr>         <tr><td>Contacto:</td><td>Rosa Mendoza</td></tr>         <tr><td>Direccion:</td><td>Calle Hamiraya #432</td></tr>         <tr><td>Teléfono:</td><td>79876543</td></tr>         <tr><td colspan='2'><center><a class='btn btn-primary' href='/pedido'         style='color: white;'>Ver Pedido</a></center></td></tr>         </table>         </div>`)[0];
+                popup_2723e2453516f0cd1a62a8d974f20c70.setContent(html_d06e0af7819daf07363fc1419cfa4f88);
+            
+        
+
+        marker_0556c28e34b72a7823b46bf1d6f2e1b1.bindPopup(popup_2723e2453516f0cd1a62a8d974f20c70)
+        ;
+
+        
+    
+    
+            marker_0556c28e34b72a7823b46bf1d6f2e1b1.bindTooltip(
+                `<div>
+                     Tienda: Tienda Doña Rosa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0556c28e34b72a7823b46bf1d6f2e1b1.setIcon(icon_54d42e361a6a08bfe182a39030849385);
+            
+</script>
+</html>
